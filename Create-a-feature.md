@@ -1,6 +1,4 @@
-## Create a feature
-
-### Location
+## Location
 
 All the features should be located under the `features/` folder. This is a convention making easier for a newcomer to understand project's architecture.
 
@@ -16,7 +14,7 @@ Hence, adding a `fr.kazejiyu.foo.feature` plug-in to the project would result in
 │           feature.xml
 ```
 
-### Add to Maven build
+## Add to Maven build
 
 In order to be taken into account by Maven, the plug-in must be added as a sub-module of the _features_ module. To this end, the _features/pom.xml_ must be enhanced with a `<module>` tag as follows:
 
