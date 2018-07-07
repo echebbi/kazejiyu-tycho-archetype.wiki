@@ -1,6 +1,4 @@
-## Create a plug-in
-
-### Location
+## Location
 
 All the plug-ins should be located under the `bundles/` folder. This is a convention making easier for a newcomer to understand project's architecture.
 
@@ -22,7 +20,7 @@ Hence, adding a `fr.kazejiyu.foo.core` plug-in to the project would result in th
 │       └───src
 ```
 
-### Add to Maven build
+## Add to Maven build
 
 In order to be taken into account by Maven, the plug-in must be added as a sub-module of the _bundles_ module. To this end, the _bundles/pom.xml_ file must be enhanced with a `<module>` tag as follows:
 
