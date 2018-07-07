@@ -1,6 +1,4 @@
-## Create a test plug-in
-
-### Location
+## Location
 
 All the test plug-ins should be located under the `tests/` folder. This is a convention making easier for a newcomer to understand project's architecture.
 
@@ -21,7 +19,7 @@ Hence, adding a `fr.kazejiyu.foo.core.tests` plugin-in to the project would resu
         │       MANIFEST.MF
 ``` 
 
-### Add to Maven build
+## Add to Maven build
 
 In order to be taken into account by Maven, the plug-in must be added as a sub-module of the _tests_ module. To this end, the _tests/pom.xml_ must be enhanced with a `<module>` tag as follows:
 
@@ -62,7 +60,7 @@ Moreover, a _pom.xml_ must be added to the `fr.kazejiyu.foo.core.tests` folder ;
 
 > **Note**: the important thing here is the _eclipse-test-plugin_ packaging.
 
-### Execute the tests
+## Execute the tests
 
 The tests can be executed with `mvn verify`.
 
