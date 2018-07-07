@@ -1,0 +1,1 @@
+This is the Wiki of the `kazejiyu-tycho-archetype`, a [Maven Archetype](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html) that can be used to generate the architecture of a [Tycho](https://www.eclipse.org/tycho/) project.
