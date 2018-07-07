@@ -1,4 +1,4 @@
-### Define the update site
+## Define the update site
 
 Through [p2 update sites](http://www.vogella.com/tutorials/EclipseP2Update/article.html), you can provide your users an easy way to download your plug-ins. The archetype automatically defines an empty one with:
 
@@ -6,7 +6,7 @@ Through [p2 update sites](http://www.vogella.com/tutorials/EclipseP2Update/artic
 
 This file can be modified from Eclipse IDE in order to add new features to the update site.
 
-### Update Tycho build
+## Update Tycho build
 
 In order to tell Tycho to generate an update site, the `releng/<artifactId>.releng.p2/pom.xml` file must be modified to specify the right packaging :
 
@@ -31,7 +31,7 @@ In order to tell Tycho to generate an update site, the `releng/<artifactId>.rele
 
 > **Note**: by default, the line `<packaging>eclipse-repository</packaging>` is commented because Tycho build fails when it tries to generate an empty update site.
 
-### Generate the update site
+## Generate the update site
 
 The command `mvn package` generates a functional update site in:
 
